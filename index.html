@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tulip Gardening Guide - Welcome</title>
+    <meta http-equiv="refresh" content="0; url=tulip_gardening.html">
+    <link rel="canonical" href="tulip_gardening.html">
+    <style>
+        body {
+            font-family: 'Georgia', serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            text-align: center;
+            padding: 2rem;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+        }
+        .loading {
+            font-size: 1.5rem;
+            margin-bottom: 1rem;
+        }
+        .redirect-link {
+            color: #ffecd2;
+            text-decoration: none;
+            font-size: 1.2rem;
+            padding: 1rem 2rem;
+            border: 2px solid #ffecd2;
+            border-radius: 25px;
+            transition: all 0.3s ease;
+        }
+        .redirect-link:hover {
+            background: #ffecd2;
+            color: #667eea;
+        }
+    </style>
+</head>
+<body>
+    <div class="loading">🌷 Loading Tulip Gardening Guide...</div>
+    <p>If you are not redirected automatically, <a href="tulip_gardening.html" class="redirect-link">click here</a>.</p>
+    
+    <script>
+        // Fallback redirect in case meta refresh doesn't work
+        setTimeout(function() {
+            window.location.href = 'tulip_gardening.html';
+        }, 1000);
+    </script>
+</body>
+</html>
