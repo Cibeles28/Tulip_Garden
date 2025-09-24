@@ -12,12 +12,11 @@
   # Environment variables for the build process
   NODE_VERSION = "18"
 
-# Redirect rules for single page applications
+# Redirect rules - serve index.html by default
 [[redirects]]
-  from = "/*"
-  to = "/tulip_gardening.html"
+  from = "/"
+  to = "/index.html"
   status = 200
-  conditions = {Role = ["admin"]}
 
 # Headers for security and performance
 [[headers]]
